@@ -7,6 +7,6 @@ thexp编写的目的有两个：
 
 thexp wiki中将展示thexp的完整教程，包括三部分：
 
- - 快速入门
+ - [Quick Start](https://github.com/sailist/thexp/wiki/Quick-Start)
  - API示例
  - 风格指南
