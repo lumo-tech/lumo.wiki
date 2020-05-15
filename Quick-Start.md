@@ -13,7 +13,7 @@
 
 > 该节介绍的功能的全部示例位于 [examples/8.params.py](https://github.com/sailist/thexp/blob/master/examples/8.params.py) 中
 
-## 基本用法
+## 基本使用
 可以通过直接创建该类的实例来创建你需要的超参数。
 
 ```python
