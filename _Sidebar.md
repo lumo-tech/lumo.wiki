@@ -1,26 +1,22 @@
- - [Home]()
- - [Quick Start]()
-   - [超参数声明](https://github.com/sailist/thexp/wiki/Quick-Start#%E8%B6%85%E5%8F%82%E6%95%B0%E5%A3%B0%E6%98%8E)
-     - [基本使用](https://github.com/sailist/thexp/wiki/Quick-Start#%E8%B6%85%E5%8F%82%E6%95%B0%E5%A3%B0%E6%98%8E)
-     - [继承](https://github.com/sailist/thexp/wiki/Quick-Start#%E7%BB%A7%E6%89%BF)
-     - [命令行参数](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%82%E6%95%B0)
-     - [限制域](https://github.com/sailist/thexp/wiki/Quick-Start#%E9%99%90%E5%88%B6%E5%9F%9F)
-     - [Grid Search](https://github.com/sailist/thexp/wiki/Quick-Start#grid-search)
-   - [变量记录](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%8F%98%E9%87%8F%E8%AE%B0%E5%BD%95)
-     - [基本使用](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8)
-     - [输出格式控制](https://github.com/sailist/thexp/wiki/Quick-Start#%E8%BE%93%E5%87%BA%E6%A0%BC%E5%BC%8F%E6%8E%A7%E5%88%B6)
-     - [平均值](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%B9%B3%E5%9D%87%E5%80%BC)
-   - [日志输出](https://github.com/sailist/thexp/wiki/Quick-Start#%E6%97%A5%E5%BF%97%E8%BE%93%E5%87%BA)
-     - [基本使用](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8-1)
-     - [添加输出目录](https://github.com/sailist/thexp/wiki/Quick-Start#%E6%B7%BB%E5%8A%A0%E8%BE%93%E5%87%BA%E7%9B%AE%E5%BD%95)
-   - [随机种子管理](https://github.com/sailist/thexp/wiki/Quick-Start#%E9%9A%8F%E6%9C%BA%E7%A7%8D%E5%AD%90%E7%AE%A1%E7%90%86)
-   - [模型保存](https://github.com/sailist/thexp/wiki/Quick-Start#%E6%A8%A1%E5%9E%8B%E4%BF%9D%E5%AD%98)
-   - [试验管理](https://github.com/sailist/thexp/wiki/Quick-Start#%E8%AF%95%E9%AA%8C%E7%AE%A1%E7%90%86)
-     - [目录管理和维护](https://github.com/sailist/thexp/wiki/Quick-Start#%E7%9B%AE%E5%BD%95%E7%AE%A1%E7%90%86%E5%92%8C%E7%BB%B4%E6%8A%A4)
-     - [全局配置管理](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%85%A8%E5%B1%80%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86)
-   - [试验流程抽象](https://github.com/sailist/thexp/wiki/Quick-Start#%E8%AF%95%E9%AA%8C%E6%B5%81%E7%A8%8B%E6%8A%BD%E8%B1%A1)
-     - [内部维护变量](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%86%85%E9%83%A8%E7%BB%B4%E6%8A%A4%E5%8F%98%E9%87%8F)
-     - [完整训练流程](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%AE%8C%E6%95%B4%E8%AE%AD%E7%BB%83%E6%B5%81%E7%A8%8B)
-     - [更改试验名](https://github.com/sailist/thexp/wiki/Quick-Start#%E6%9B%B4%E6%94%B9%E8%AF%95%E9%AA%8C%E5%90%8D)
-     - [回调函数](https://github.com/sailist/thexp/wiki/Quick-Start#%E5%9B%9E%E8%B0%83%E5%87%BD%E6%95%B0)
+- 超参数&指标控制
+  - 参数控制
+    - [多端读取配置（json/yaml/argv/hydra/dict）]() | [code](https://github.com/sailist/lumo/blob/67cadd56e829bd3d28b7da4afdf10f9ec5457e71/examples/params/quick_start.py) 
+    - [约束参数域]() | [code](https://github.com/sailist/lumo/blob/609ff44f8446ef020a7684565ff6a763462dd291/examples/params/constrain.py)
+    - [参数类的继承]() | [code](https://github.com/sailist/lumo/blob/609ff44f8446ef020a7684565ff6a763462dd291/examples/params/extends.py)
+  - [实验指标记录]() | [code](https://github.com/sailist/lumo/blob/74813088cf5de5105912bba97a784b89676c5b00/examples/meter/quick_start.py)
+- 数据管理
+  - [使用统一的数据流接口构建数据集]() | [code](https://github.com/sailist/lumo/blob/67cadd56e829bd3d28b7da4afdf10f9ec5457e71/examples/data/quick_start.py)
+  - [统一管理&懒加载 DataLoader (DataModule)]() | [code](https://github.com/sailist/lumo/blob/092b1a3033d92e58ecde9e8596f1a7c4352220de/examples/data/datamodule.py)
+  - 应对多数据源
+    - [batch_size 相同(Nested DatasetBuilder)]() | [code](https://github.com/sailist/lumo/blob/67cadd56e829bd3d28b7da4afdf10f9ec5457e71/examples/data/nest_datasets.py)
+    - [batch_size 不同(DataLoaderSide)]() | [code](https://github.com/sailist/lumo/blob/3dc3f48994218b278114d4eed670250a63439502/examples/data/dataloader_side.py)
+  - [最好用的 collate_fn]()
+- 实验管理
+  - [目录分配、代码提交]()
+- 训练生命周期管理
+  - [基本使用](https://github.com/sailist/lumo/blob/609ff44f8446ef020a7684565ff6a763462dd291/examples/trainer/quick_start.py)
+  - Callback 使用
+  - 集成模块介绍
+  - [Trainer 的多种打开方式]()
+  - [0 改动单机多卡训练（with accelerate）]()
 
